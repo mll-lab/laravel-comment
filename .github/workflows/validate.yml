@@ -36,6 +36,12 @@ jobs:
           extensions: ${{ env.REQUIRED_PHP_EXTENSIONS }}
           php-version: ${{ matrix.php-version }}
 
+      # Laravel 10 and 11 are past security support, so every release of them is
+      # blocked by advisories that will never be fixed. Test them anyway as long
+      # as they are supported, but keep blocking for versions that still get fixes.
+      - if: matrix.laravel-version == '^10' || matrix.laravel-version == '^11'
+        run: composer config policy.advisories.block false
+
       - run: composer require illuminate/support:${{ matrix.laravel-version }} --no-interaction --prefer-dist --no-progress
 
       - run: vendor/bin/phpunit
