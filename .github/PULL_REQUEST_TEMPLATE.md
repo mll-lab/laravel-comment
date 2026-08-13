@@ -10,5 +10,5 @@
 
 **Breaking changes**
 
-<!-- Are existing use cases affected and require changes when upgrading? 
+<!-- Are existing use cases affected and require changes when upgrading?
 If so, describe the necessary changes in UPGRADE.md. -->
