@@ -42,6 +42,11 @@
         "allow-plugins": {
             "ergebnis/composer-normalize": true,
             "kylekatarnls/update-helper": true
+        },
+        "policy": {
+            "advisories": {
+                "block": false
+            }
         }
     },
     "extra": {
