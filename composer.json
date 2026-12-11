@@ -25,7 +25,7 @@
     "require-dev": {
         "ergebnis/composer-normalize": "^2",
         "fakerphp/faker": "^1.8",
-        "orchestra/testbench": "^8 || ^9 || ^10 || ^11.4",
+        "orchestra/testbench": "^8.41 || ^9.20 || ^10.14 || ^11.4",
         "phpunit/phpunit": "^10 || ^11 || ^12"
     },
     "autoload": {
